@@ -1,6 +1,6 @@
 # ArcLedger downloads
 
-This repository publishes the signed Windows installers for [ArcLedger](https://getarcledger.com). It contains release
+This repository publishes the signed Windows installers for [ArcLedger](https://getarcledger.com/?utm_source=github&utm_campaign=profile). It contains release
 files only; ArcLedger's source code isn't published here.
 
 Each release has:
